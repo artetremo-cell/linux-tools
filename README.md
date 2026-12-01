@@ -59,6 +59,10 @@ For the **mouse tool**, Solaar must be installed. After installing it, re-plug t
 
 All tools are plain bash/Python and easy to adapt. For example, to add another combination to *Combine audio*, add a line to the `zenity` list and a matching `case` block. The internal sink name must start with `kombi_` so the auto cleanup finds it.
 
+## About
+
+These tools were built together with **Claude** (Anthropic's AI assistant) in [Claude Code](https://claude.com/claude-code). I described what I needed, Claude wrote and tested the scripts on my system, and I tried them out and gave feedback.
+
 ## License
 
 **[PolyForm Noncommercial 1.0.0](LICENSE.md)**: free to use, modify and share for any **non-commercial** purpose. When you pass it on, include the license text (or its URL) and the `Required Notice` line.

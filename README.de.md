@@ -57,6 +57,10 @@ Für die **Maustasten** muss Solaar installiert sein. Danach den Empfänger einm
 
 Alles ist einfaches Bash bzw. Python und leicht anzupassen. Für eine weitere Kombination in *Audio kombinieren* fügst du zum Beispiel eine Zeile in der `zenity`-Liste und einen passenden `case`-Block hinzu. Der interne Name muss mit `kombi_` beginnen, damit das automatische Aufräumen ihn findet.
 
+## Entstehung
+
+Diese Tools sind zusammen mit **Claude** (KI-Assistent von Anthropic) in [Claude Code](https://claude.com/claude-code) entstanden. Ich habe beschrieben, was ich brauche, Claude hat die Scripte geschrieben und auf meinem System getestet, und ich habe sie ausprobiert und Rückmeldung gegeben.
+
 ## Lizenz
 
 **[PolyForm Noncommercial 1.0.0](LICENSE.md)**: Nutzen, Ändern und Weitergeben ist für **nicht-kommerzielle** Zwecke frei. Bei der Weitergabe den Lizenztext (oder dessen URL) und die Zeile `Required Notice` beilegen.
