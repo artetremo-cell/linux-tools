@@ -1,0 +1,4 @@
+# persönliche Einstellungen nicht hochladen
+einstellungen.conf
+__pycache__/
+*.pyc
