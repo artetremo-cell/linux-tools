@@ -40,8 +40,15 @@ call('ApplyMonitorsConfig', GLib.Variant('(uua(iiduba(ssa{sv}))a{sv})', (serial,
 PY
 }
 
+# Läuft unter der PID aus der PID-Datei wirklich unser Wächter? (Schutz gegen wiederverwendete PIDs)
+waechter_laeuft() {
+    local pid
+    pid=$(cat "$WAECHTER_PID" 2>/dev/null) || return 1
+    [ -n "$pid" ] && tr '\0' ' ' < "/proc/$pid/cmdline" 2>/dev/null | grep -q "bildschirm-spiegeln.sh --waechter"
+}
+
 waechter_stoppen() {
-    [ -f "$WAECHTER_PID" ] && kill "$(cat "$WAECHTER_PID")" 2>/dev/null
+    waechter_laeuft && kill "$(cat "$WAECHTER_PID")" 2>/dev/null
     rm -f "$WAECHTER_PID"
 }
 
@@ -57,6 +64,8 @@ waechter() {
     local vorher jetzt
     vorher=$(angemeldet)
     while sleep 2; do
+        # Grafiksitzung weg (Abmelden)? Dann beendet sich der Wächter, statt ins Leere weiterzulaufen.
+        xrandr --current >/dev/null 2>&1 || break
         jetzt=$(angemeldet)
         [ "$jetzt" = "$vorher" ] && continue
         vorher=$jetzt
@@ -74,6 +83,7 @@ waechter() {
 }
 
 if [ "$1" = "--waechter" ]; then
+    waechter_laeuft && exit 0   # es läuft schon einer -> nie zwei gleichzeitig
     echo $$ > "$WAECHTER_PID"
     # PID-Datei nur löschen, wenn sie noch zu diesem Wächter gehört
     trap '[ "$(cat "$WAECHTER_PID" 2>/dev/null)" = "$$" ] && rm -f "$WAECHTER_PID"' EXIT
