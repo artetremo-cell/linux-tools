@@ -47,6 +47,7 @@ Für die **Maustasten** muss Solaar installiert sein. Danach den Empfänger einm
 ## Benutzung
 
 - **Bildschirm spiegeln:** Doppelklick schaltet zwischen *gespiegelt* und *erweitert* um.
+  - Solange gespiegelt ist, hält ein kleiner Wächter im Hintergrund die Spiegelung aufrecht: Meldet sich eine Anzeige ab (z. B. Fernseher im Tiefschlaf) und wieder an, stellt Cinnamon kurz den erweiterten Desktop her, und der Wächter schaltet nach ein paar Sekunden zurück auf Spiegeln. Umschalten auf *erweitert* beendet den Wächter.
 - **Audio kombinieren:** Option im Fenster wählen. *Kombination aufheben* geht zurück auf ein einzelnes Gerät.
 - **Backup:** Bestätigen, einmal das Passwort eingeben (für Timeshift), auf das Ergebnis-Fenster warten.
   - System wiederherstellen: mit der Timeshift-App.

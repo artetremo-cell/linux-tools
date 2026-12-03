@@ -49,6 +49,7 @@ For the **mouse tool**, Solaar must be installed. After installing it, re-plug t
 ## Usage
 
 - **Mirror display:** double-click toggles between *mirrored* and *extended*.
+  - While mirrored, a small background watcher keeps the mirroring alive: if a display drops out (e.g. a TV going into deep sleep) and comes back, Cinnamon briefly restores the extended layout and the watcher switches back to mirroring after a few seconds. Switching to *extended* stops the watcher.
 - **Combine audio:** pick an option in the dialog. *Kombination aufheben* (= undo) returns to a single output.
 - **Backup:** confirm, enter your password once (for Timeshift), and wait for the result dialog.
   - Restore the system with the Timeshift app.
