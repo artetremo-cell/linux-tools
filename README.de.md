@@ -7,7 +7,7 @@ Jedes Tool bekommt einen Starter auf dem Schreibtisch. Doppelklick, ein kleines 
 
 | Tool | Was es macht |
 |---|---|
-| **Bildschirm spiegeln** (`bildschirm-spiegeln.sh`) | Schaltet um zwischen „4K-Hauptanzeige auf 1080p-Zweitanzeige spiegeln“ und erweitertem Desktop. Die UI-Skalierung (z. B. 200 %) bleibt dabei erhalten. |
+| **Bildschirm spiegeln** (`bildschirm-spiegeln.sh`) | Schaltet um zwischen „4K-Hauptanzeige auf 1080p-Zweitanzeige spiegeln“ und erweitertem Desktop. Die UI-Skalierung (z. B. 200 %) bleibt dabei erhalten. Solange gespiegelt ist, stellt ein Wächter im Hintergrund die Spiegelung automatisch wieder her, wenn sich eine Anzeige ab- und wieder anmeldet (z. B. Fernseher im Tiefschlaf). |
 | **Audio kombinieren** (`audio-kombinieren.sh`) | Spielt Ton auf mehreren Ausgängen gleichzeitig, z. B. zwei Bluetooth-Boxen oder Kabel-Kopfhörer + Bluetooth-Box mit Laufzeitausgleich. Ein Wächter im Hintergrund räumt automatisch auf, wenn sich ein Gerät trennt. |
 | **Backup** (`backup.sh`) | Backup auf Knopfdruck: Timeshift-Snapshot des Systems + komprimiertes Archiv (`.tar.zst`) des Home-Ordners auf eine externe Platte (klappt auch mit NTFS). Alte Archive werden automatisch gelöscht. |
 | **Maustasten** (`mx-tasten.py`) | Einfache Oberfläche zum Umbelegen der Tasten einer **Logitech MX Master 3S** (Mitteltaste, Zurück, Vorwärts, Gesten-Taste, Taste hinter dem Rad). Baut auf [Solaar](https://github.com/pwr-Solaar/Solaar) auf. |

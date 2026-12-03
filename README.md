@@ -7,7 +7,7 @@ Each tool gets a desktop launcher. Double-click it and a small dialog does the r
 
 | Tool | What it does |
 |---|---|
-| **Mirror display** (`bildschirm-spiegeln.sh`) | Toggles between mirroring a 4K main display onto a 1080p second display and extended desktop. The UI scaling (e.g. 200 %) stays intact. |
+| **Mirror display** (`bildschirm-spiegeln.sh`) | Toggles between mirroring a 4K main display onto a 1080p second display and extended desktop. The UI scaling (e.g. 200 %) stays intact. While mirrored, a background watcher restores the mirroring automatically when a display drops out and comes back (e.g. a TV in deep sleep). |
 | **Combine audio** (`audio-kombinieren.sh`) | Plays sound on several outputs at once, e.g. two Bluetooth speakers, or wired headphones + a Bluetooth speaker with delay compensation. A background watcher cleans up automatically if a device disconnects. |
 | **Backup** (`backup.sh`) | One-click backup: Timeshift system snapshot + compressed archive (`.tar.zst`) of your home folder on an external drive (also works on NTFS). Old archives are rotated. |
 | **Mouse buttons** (`mx-tasten.py`) | A simple GUI to remap the buttons of a **Logitech MX Master 3S** (middle, back, forward, gesture button, button behind the wheel). Built on top of [Solaar](https://github.com/pwr-Solaar/Solaar). |
